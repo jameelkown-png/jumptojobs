@@ -1,0 +1,8 @@
+{
+  "name": "Meridian Career Agent",
+  "description": "Personal AI job application agent for job analysis, independent ATS-tailored resumes, PDF and DOCX export, cover letters, application tracking, and interview preparation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
